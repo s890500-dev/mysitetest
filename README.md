@@ -31,3 +31,7 @@
 .
 ├── index.html          # 主要單一檔案網頁應用程式（含 HTML、CSS 與 JavaScript）
 └── README.md           # 專案說明文件
+
+### 🔗 我的測試網頁快捷連結
+   - 📊 [銷售明細自動化樞紐分析儀表板](https://s890500-dev.github.io/mysitetest/pivotanalyze.html)
+   - 🌸 [Perfume 網頁](https://s890500-dev.github.io/mysitetest/Perfume.html)
